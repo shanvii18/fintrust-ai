@@ -50,6 +50,9 @@ body {
   @apply btn bg-teal-600 text-white hover:bg-teal-500 dark:bg-teal-500 dark:text-slate-950 dark:hover:bg-teal-400;
 }
 
+/* Panels rendered inside the details tabs drop their own card chrome. */
+.bare > .card { border: 0; border-radius: 0; box-shadow: none; background: transparent; }
+
 .scroll-thin { scrollbar-width: thin; scrollbar-color: rgb(100 116 139 / 0.4) transparent; }
 
 @keyframes step-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }

@@ -91,7 +91,7 @@ export default function TraceTimeline({ run, revealed, running }) {
     { key: 'execute', title: 'Deterministic Execution & Citation Binding', subtitle: 'In-browser SQLite (WASM)' },
   ];
   return (
-    <div className="grid gap-3 md:grid-cols-2 2xl:grid-cols-4">
+    <div className="grid gap-3 md:grid-cols-2">
       {placeholders.map((ph, i) => {
         const step = steps[i];
         const shown = step && i < revealed;
